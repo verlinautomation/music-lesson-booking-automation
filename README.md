@@ -23,7 +23,7 @@ These numbers are estimates for one branch, based on my own experience as a musi
 5. When staff set the booking to Paid, the student and teacher get a confirmation, and the student joins the class list.
 6. If nobody pays, the student gets a reminder after 2 days. After 3 days, the slot opens again.
 
-![As-built map of the lesson booking system](Lesson_Booking_Map_As_Built_v2.png)
+![As-built map of the lesson booking system](Lesson%20Booking%20Map-As%20Built.png)
 
 ## The 8 Zaps
 
@@ -58,6 +58,6 @@ These numbers are estimates for one branch, based on my own experience as a musi
 | File | What it is |
 | --- | --- |
 | `Zapfile_clean.json` | A cleaned export of the 8 Zaps, to show how they are built |
-| `Lesson_Booking_Map_As_Built_v2.png` | A map of what the finished system does |
+| `Lesson Booking Map-As Built.png` | A map of what the finished system does |
 
 Email addresses, links and account IDs were removed from the export, so it won't run as it is.
