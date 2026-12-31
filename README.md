@@ -43,6 +43,7 @@ These numbers are estimates for one branch, based on my own experience as a musi
 ## Results
 
 - **Tests:** 8 of 8 test cases passed with made-up students (December 2026). One failed first and passed after a fix.
+- **3-day wait:** the reminder and expiry were also tested with the full 3-day wait.
 - **Speed:** 13 minutes from request to reserved slot, measured in one test. It depends on how fast the teacher answers.
 - **Time saved:** about 2 hours of staff calls a week per branch. This is an estimate, not a measured result.
 
@@ -51,7 +52,6 @@ These numbers are estimates for one branch, based on my own experience as a musi
 - Demo only: made-up data and a placeholder payment link.
 - It needs a paid Zapier plan, because every Zap has more than 2 steps.
 - Some steps are manual. Staff check the room, and follow up if a teacher doesn't reply.
-- The reminder and expiry emails were tested with shortened waits.
 
 ## Files
 
